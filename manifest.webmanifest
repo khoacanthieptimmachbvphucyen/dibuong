@@ -1,0 +1,18 @@
+{
+  "id": "/dibuong/",
+  "name": "Đi buồng CTTM",
+  "short_name": "Đi buồng",
+  "description": "Ứng dụng đi buồng Khoa Can thiệp tim mạch – BV Đa khoa Phúc Yên",
+  "lang": "vi",
+  "start_url": "/dibuong/",
+  "scope": "/dibuong/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eef2f6",
+  "theme_color": "#1f6fb8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
